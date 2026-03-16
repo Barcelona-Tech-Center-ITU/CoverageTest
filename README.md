@@ -2,6 +2,8 @@
 
 Example Android app demonstrating how to integrate and use the **GIGA Coverage** library (`GIGA-coverage-release.aar`). The library collects network coverage measurements (location, signal strength, cell info, speed tests) and sends them to a remote API.
 
+The full library source code, documentation, and a working example app can be found at [Barcelona-Tech-Center-ITU/CoverageLibrary](https://github.com/Barcelona-Tech-Center-ITU/CoverageLibrary).
+
 ## Prerequisites
 
 - Android Studio Ladybug or later
