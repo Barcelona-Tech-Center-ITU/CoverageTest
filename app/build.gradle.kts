@@ -63,4 +63,10 @@ dependencies {
     implementation("androidx.room:room-ktx:2.6.1")
     annotationProcessor("androidx.room:room-compiler:2.6.1") // or use ksp
     implementation("androidx.core:core-ktx:1.15.0")
+
+    // WorkManager for background measurements
+    implementation("androidx.work:work-runtime-ktx:2.9.1")
+
+    // Material Icons Extended for Compose
+    implementation("androidx.compose.material:material-icons-extended:1.7.0")
 }
